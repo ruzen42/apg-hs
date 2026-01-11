@@ -27,7 +27,11 @@ source-repository head
 
 library
   exposed-modules:
-      Lib
+      Apg.Archive
+      Apg.Config
+      Apg.CRC32
+      Apg.Db
+      Apg.Package
   other-modules:
       Paths_apg_hs
   autogen-modules:
